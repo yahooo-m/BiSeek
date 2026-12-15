@@ -75,17 +75,6 @@ All scores are percentages. Higher is better.
 </details>
 
 <details>
-<summary><strong>Local preview</strong></summary>
-
-From the repository root, start a local server and open [the project page](http://127.0.0.1:8000/).
-
-```bash
-python3 -m http.server 8000 --bind 127.0.0.1 --directory site
-```
-
-</details>
-
-<details>
 <summary><strong>Affiliations and citation</strong></summary>
 
 <p><sup>1</sup> Harbin Institute of Technology, Shenzhen · <sup>2</sup> Alibaba · <sup>3</sup> Hainan University<br>
