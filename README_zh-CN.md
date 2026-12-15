@@ -1,74 +1,60 @@
 <div align="center">
 
-<img src="assets/owl.webp" alt="BiSeek" width="84">
+<h1><img src="site/assets/owl.webp" width="48" alt="" align="absmiddle"> BiSeek</h1>
 
-# BiSeek
-
-### Repurposing Generative Video–Language Models for Fine-Grained Perception
+**Repurposing Generative Video–Language Models for Fine-Grained Perception**
 
 <p><a href="https://openreview.net/profile?id=~Deshui_Miao1">Deshui Miao</a><sup>1</sup> · <a href="https://openreview.net/profile?id=~Wenzhao_Gao1">Wenzhao Gao</a><sup>2</sup> · <a href="https://openreview.net/profile?id=~Xingsen_Huang1">Xingsen Huang</a><sup>3</sup> · <a href="https://openreview.net/profile?id=~Xin_Li24">Xin Li</a><sup>4,5,*</sup> · <a href="https://openreview.net/profile?id=~Haijun_Zhang1">Haijun Zhang</a><sup>1,*</sup> · <a href="https://openreview.net/profile?id=~Ming-Hsuan_Yang1">Ming-Hsuan Yang</a><sup>6</sup></p>
-<p><sup>1</sup> Harbin Institute of Technology, Shenzhen · <sup>2</sup> Alibaba · <sup>3</sup> Hainan University<br>
-<sup>4</sup> Pengcheng Laboratory · <sup>5</sup> Pazhou Lab · <sup>6</sup> University of California, Merced</p>
-<p><sup>*</sup> 通讯作者</p>
 
 <p>
   <a href="https://arxiv.org/abs/2612.20721"><img src="https://img.shields.io/badge/arXiv-2612.20721-b31b1b" alt="arXiv 2612.20721"></a>
   <a href="https://yahooo-m.github.io/BiSeek/"><img src="https://img.shields.io/badge/Project_page-Demos-127763" alt="Project page"></a>
   <a href="https://huggingface.co/papers/2612.20721"><img src="https://img.shields.io/badge/Hugging_Face-Daily_Papers-ffce52" alt="Hugging Face Daily Papers"></a>
-  <a href="assets/benchmark-results.csv"><img src="https://img.shields.io/badge/Results-CSV-4560a4" alt="Benchmark results (CSV)"></a>
 </p>
 
 <a href="README.md">English</a> · <strong>简体中文</strong>
 
 </div>
 
-**BiSeek** 根据文字描述定位事件的起止时间、跟踪目标的位置，或逐帧分割目标。给定一段视频和一条查询，所有时刻的预测都复用同一次视频与文本的双向编码。
+BiSeek 只需对视频和文字查询联合编码一次，即可定位事件、跟踪目标或逐帧分割物体。
 
 <p align="center">
-  <a href="https://huggingface.co/papers/2612.20721"><img src="assets/readme/biseek.webp" width="704" alt="BiSeek-4B 的跳伞、骑行、跳绳和街球预测。"></a>
+  <a href="https://huggingface.co/papers/2612.20721"><img src="site/assets/readme/biseek.webp" width="704" alt="BiSeek-4B 跟踪骑手、定位空翻片段并分割交错换位的两名球员。"></a><br>
+  <a href="https://yahooo-m.github.io/BiSeek/#examples">交互演示</a> · <a href="https://yahooo-m.github.io/BiSeek/#film">论文讲解 · 3 分 06 秒</a> · <a href="https://yahooo-m.github.io/BiSeek/#method">方法图解</a> · <a href="https://yahooo-m.github.io/BiSeek/#benchmarks">评测结果</a>
 </p>
-
-<p align="center">
-  <a href="https://yahooo-m.github.io/BiSeek/#examples">交互对比</a> · <a href="https://yahooo-m.github.io/BiSeek/#film">论文讲解视频 · 3 分 06 秒</a> · <a href="https://yahooo-m.github.io/BiSeek/#method">方法图解</a> · <a href="#发布计划">发布计划</a>
-</p>
-
-动图展示 BiSeek-4B 的预测。画面中用两种颜色区分的目标来自两条独立查询。视频经过变速剪辑，跟踪框在相邻采样帧之间插值，时间戳对应原视频。
 
 ## 发布计划
 
-- [x] [论文](https://arxiv.org/abs/2612.20721)、[项目主页](https://yahooo-m.github.io/BiSeek/)和[演示视频](https://huggingface.co/papers/2612.20721)
-- [x] [项目页源码](index.html)、[可视化样例](assets/examples/)、[评测结果](assets/benchmark-results.csv)和[消融实验图表](https://yahooo-m.github.io/BiSeek/#ablations)
+- [x] [项目页源码](site/)、[演示视频](site/assets/)和[评测数据](site/data/benchmark-results.csv)
 - [ ] 模型代码与环境配置说明
 - [ ] 三项任务的推理示例
-- [ ] 评测脚本与结果复现说明
+- [ ] 评测脚本与复现指南
 
-当前仓库包含静态项目页和预先生成的预测结果。模型代码和权重尚未公开，具体发布日期待定。
+演示使用预先生成的预测结果，模型代码与权重尚未公开。
 
-## 三个案例看懂三项任务
+## 任务示例
 
-| 任务 | 观察重点 | 查看结果 |
+| 任务 | 查询 | 输出 |
 | --- | --- | --- |
-| 视频时序定位（VTG） | 女子两次喝水，哪一次手里拿着卡片？标注区间为 **30–34 秒**，BiSeek-4B 预测为 **30.22–34.22 秒**。 | [对比时间轴](https://yahooo-m.github.io/BiSeek/#motion-vtg) |
-| 视频时空定位（STVG） | 两头牛靠在一起，跟踪左侧主动推挤另一头牛的目标。 | [对比跟踪框](https://yahooo-m.github.io/BiSeek/assets/motion/stvg-cows-compare.mp4) |
-| 指代视频目标分割（RVOS） | 画面里有两只熊猫，逐帧分割饲养员挪动的那只。 | [对比分割结果](https://yahooo-m.github.io/BiSeek/assets/showcase/panda-compare.mp4) |
+| 视频时序定位 | 她什么时候拿着卡片喝水？ | [30.22–34.22 秒](https://yahooo-m.github.io/BiSeek/#motion-vtg) |
+| 视频时空定位 | 哪头牛从左侧推挤另一头牛？ | [跟踪框轨迹](https://yahooo-m.github.io/BiSeek/assets/motion/stvg-cows-compare.mp4) |
+| 指代视频目标分割 | 饲养员挪动的是哪只熊猫？ | [逐帧掩码](https://yahooo-m.github.io/BiSeek/assets/showcase/panda-compare.mp4) |
 
-[浏览更多案例](https://yahooo-m.github.io/BiSeek/#examples) · [观看完整讲解](https://yahooo-m.github.io/BiSeek/assets/biseek-film.mp4) · [查看视频章节](assets/chapters/chapters.vtt)
+<details>
+<summary><strong>方法图与演示说明</strong></summary>
 
-## 方法概览
+每个视频位置都能读取完整查询，同时保留时间与空间索引。BiSeek 根据时间特征定位事件边界，利用空间图块预测目标轨迹。分割解码器还会读取独立编码的图像特征。
 
-当视频排在查询文本之前时，因果注意力使视频位置无法读取后面的文字。BiSeek 让视频和文本中的每个有效位置都能读取完整输入，同时保留视频原有的时间和空间索引。
+首页动图展示 BiSeek-4B 的预测。两个目标的颜色分别对应两条独立查询。视频经过变速剪辑，跟踪框在采样帧之间插值，时间戳对应原视频。
 
-<a href="https://yahooo-m.github.io/BiSeek/#method"><img src="assets/architecture.webp" width="940" alt="BiSeek 对视频和查询进行双向编码，分别预测时间区间、目标框轨迹和分割掩码。"></a>
+<a href="https://yahooo-m.github.io/BiSeek/#method"><img src="site/assets/architecture.webp" width="920" alt="BiSeek 方法总图"></a>
 
-- **时间区间**根据时间单元的边界特征确定事件的开始和结束。
-- **目标轨迹**利用各时刻的空间图块特征定位目标框。
-- **分割掩码**结合查询特征、时间边界特征和独立编码的图像特征生成。
+</details>
 
-[查看交互式方法图和注意力可视化](https://yahooo-m.github.io/BiSeek/#method)
+<details>
+<summary><strong>评测结果 · BiSeek-2B 与 BiSeek-4B</strong></summary>
 
-## 评测结果
-
-以下得分均为百分数，数值越高越好。每行使用相同的数据划分和指标对比两个模型规模。
+以下指标均以百分数表示，数值越高越好。
 
 | 任务 | 数据集 | 指标 | BiSeek-2B | BiSeek-4B |
 | --- | --- | --- | ---: | ---: |
@@ -84,13 +70,28 @@
 | RVOS | ReVOS Overall | J&F | 69.6 | **72.1** |
 | RVOS | ReasonVOS | J&F | 68.5 | **72.2** |
 
-[完整对比数据（CSV）](assets/benchmark-results.csv) · [交互图表](https://yahooo-m.github.io/BiSeek/#benchmarks) · [消融实验](https://yahooo-m.github.io/BiSeek/#ablations)
+[完整评测表（CSV）](site/data/benchmark-results.csv) · [消融实验](https://yahooo-m.github.io/BiSeek/#ablations)
 
-## 在本地查看项目页
+</details>
 
-在仓库根目录运行 `python3 -m http.server 8000 --bind 127.0.0.1`，然后打开[本地项目页](http://127.0.0.1:8000/)。网页直接读取 [assets](assets/) 中的预测结果，无需下载模型或使用 GPU。
+<details>
+<summary><strong>本地预览</strong></summary>
 
-## 引用
+在仓库根目录启动本地服务，然后打开[项目页](http://127.0.0.1:8000/)。
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1 --directory site
+```
+
+</details>
+
+<details>
+<summary><strong>作者单位与引用</strong></summary>
+
+<p><sup>1</sup> Harbin Institute of Technology, Shenzhen · <sup>2</sup> Alibaba · <sup>3</sup> Hainan University<br>
+<sup>4</sup> Pengcheng Laboratory · <sup>5</sup> Pazhou Lab · <sup>6</sup> University of California, Merced</p>
+
+<sup>*</sup> 通讯作者
 
 ```bibtex
 @misc{miao2026biseek,
@@ -103,3 +104,5 @@
   url           = {https://arxiv.org/abs/2612.20721}
 }
 ```
+
+</details>

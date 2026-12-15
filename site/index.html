@@ -9,26 +9,26 @@
   <meta property="og:description" content="One video–query encoding for temporal grounding, box tubes and mask sets.">
   <title>BiSeek · Fine-Grained Video Perception</title>
   <link rel="icon" href="assets/owl.webp">
-  <link rel="preload" as="script" href="assets/showcase/cases.js?v=compare">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="method-tour.css">
-  <link rel="stylesheet" href="comparison.css">
-  <link rel="stylesheet" href="timing.css">
-  <link rel="stylesheet" href="benchmark-chart.css">
-  <link rel="stylesheet" href="ablation.css?v=table-labels">
+  <link rel="preload" as="script" href="data/showcase.js?v=compare">
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/method-tour.css">
+  <link rel="stylesheet" href="styles/comparison.css">
+  <link rel="stylesheet" href="styles/timing.css">
+  <link rel="stylesheet" href="styles/benchmark-chart.css">
+  <link rel="stylesheet" href="styles/ablation.css?v=table-labels">
   <script>try { if (localStorage.getItem('biseek-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}</script>
-  <link rel="stylesheet" href="showcase.css?v=compare">
-  <link rel="stylesheet" href="motion.css?v=1">
-  <link rel="stylesheet" href="film-chapters.css">
-  <script src="assets/showcase/cases.js?v=compare" defer></script>
-  <script src="showcase.js?v=motion" defer></script>
-  <script src="assets/research.js" defer></script>
-  <script src="site.js" defer></script>
-  <script src="film-chapters.js?v=motion" defer></script>
-  <script src="benchmark-chart.js" defer></script>
-  <script src="ablation.js?v=table-labels" defer></script>
-  <script src="assets/motion/cases.js?v=1" defer></script>
-  <script src="motion.js?v=1" defer></script>
+  <link rel="stylesheet" href="styles/showcase.css?v=compare">
+  <link rel="stylesheet" href="styles/motion.css?v=1">
+  <link rel="stylesheet" href="styles/film-chapters.css">
+  <script src="data/showcase.js?v=compare" defer></script>
+  <script src="scripts/showcase.js?v=motion" defer></script>
+  <script src="data/research.js" defer></script>
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/film-chapters.js?v=motion" defer></script>
+  <script src="scripts/benchmark-chart.js" defer></script>
+  <script src="scripts/ablation.js?v=table-labels" defer></script>
+  <script src="data/motion.js?v=1" defer></script>
+  <script src="scripts/motion.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -277,7 +277,7 @@
             <ol id="bench-ranking"></ol>
           </div>
           <div id="benchmark-table-view" hidden><div class="table-wrap" role="region" aria-label="Benchmark table" tabindex="0"><table id="bench-table"></table></div><p class="note">Scores are percentages. An em dash indicates an unreported metric. Bold values lead the methods listed in that column.</p></div>
-          <div class="bench-footer"><button type="button" id="bench-tour" aria-pressed="false">Play metric tour</button><a class="action small" href="assets/benchmark-results.csv" download>Download all results <small>CSV</small></a></div>
+          <div class="bench-footer"><button type="button" id="bench-tour" aria-pressed="false">Play metric tour</button><a class="action small" href="data/benchmark-results.csv" download>Download all results <small>CSV</small></a></div>
         </div>
       </div>
     </section>
@@ -313,6 +313,6 @@
   </main>
   <footer><div class="wrap"><a class="brand" href="#top"><img src="assets/owl.webp" width="31" height="31" alt=""><b>BiSeek</b></a><a href="#top" class="text-link">Back to top</a></div></footer>
   <dialog id="viewer"><div class="dialog-top"><strong id="dialog-title"></strong><button id="close" class="close-btn" type="button" aria-label="Close viewer">Close</button></div><div id="dialog-media"></div></dialog>
-  <noscript><div class="noscript"><a href="assets/biseek-film.mp4">Watch the film</a> or <a href="assets/benchmark-results.csv">download the results</a>. Interactive comparisons require JavaScript.</div></noscript>
+  <noscript><div class="noscript"><a href="assets/biseek-film.mp4">Watch the film</a> or <a href="data/benchmark-results.csv">download the results</a>. Interactive comparisons require JavaScript.</div></noscript>
 </body>
 </html>
