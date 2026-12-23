@@ -77,7 +77,7 @@ BiSeek 只需对视频和文字查询联合编码一次，即可定位事件、�
 <details>
 <summary><strong>作者单位与引用</strong></summary>
 
-<p><sup>1</sup> Harbin Institute of Technology, Shenzhen · <sup>2</sup> Alibaba · <sup>3</sup> Hainan University<br>
+<p><sup>1</sup> Harbin Institute of Technology, Shenzhen · <sup>2</sup> Independent Researcher · <sup>3</sup> Hainan University<br>
 <sup>4</sup> Pengcheng Laboratory · <sup>5</sup> Pazhou Lab · <sup>6</sup> University of California, Merced</p>
 
 <sup>*</sup> 通讯作者
