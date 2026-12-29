@@ -4,7 +4,7 @@
 
 **Repurposing Generative Video–Language Models for Fine-Grained Perception**
 
-<p><a href="https://openreview.net/profile?id=~Deshui_Miao1">Deshui Miao</a><sup>1</sup> · <a href="https://openreview.net/profile?id=~Wenzhao_Gao1">Wenzhao Gao</a><sup>2</sup> · <a href="https://openreview.net/profile?id=~Xingsen_Huang1">Xingsen Huang</a><sup>3</sup> · <a href="https://openreview.net/profile?id=~Xin_Li24">Xin Li</a><sup>4,5,*</sup> · <a href="https://openreview.net/profile?id=~Haijun_Zhang1">Haijun Zhang</a><sup>1,*</sup> · <a href="https://openreview.net/profile?id=~Ming-Hsuan_Yang1">Ming-Hsuan Yang</a><sup>6</sup></p>
+<p><a href="https://openreview.net/profile?id=~Deshui_Miao1">Deshui Miao</a><sup>1</sup> · <a href="https://openreview.net/profile?id=~Wenzhao_Gao1">Akira Gao</a><sup>2</sup> · <a href="https://openreview.net/profile?id=~Xingsen_Huang1">Xingsen Huang</a><sup>3</sup> · <a href="https://openreview.net/profile?id=~Xin_Li24">Xin Li</a><sup>4,5,*</sup> · <a href="https://openreview.net/profile?id=~Haijun_Zhang1">Haijun Zhang</a><sup>1,*</sup> · <a href="https://openreview.net/profile?id=~Ming-Hsuan_Yang1">Ming-Hsuan Yang</a><sup>6</sup></p>
 
 <p>
   <a href="https://arxiv.org/abs/2612.20721"><img src="https://img.shields.io/badge/arXiv-2612.20721-b31b1b" alt="arXiv 2612.20721"></a>
@@ -85,7 +85,7 @@ BiSeek 只需对视频和文字查询联合编码一次，即可定位事件、�
 ```bibtex
 @misc{miao2026biseek,
   title         = {{BiSeek}: Repurposing Generative Video--Language Models for Fine-Grained Perception},
-  author        = {Miao, Deshui and Gao, Wenzhao and Huang, Xingsen and
+  author        = {Miao, Deshui and Gao, Akira and Huang, Xingsen and
                    Li, Xin and Zhang, Haijun and Yang, Ming-Hsuan},
   year          = {2026},
   eprint        = {2612.20721},
